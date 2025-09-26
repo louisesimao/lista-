@@ -1,0 +1,53 @@
+// Source code is decompiled from a .class file using FernFlower decompiler (from Intellij IDEA).
+package br.comLista.controller;
+
+import java.util.List;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.web.bind.annotation.CrossOrigin;
+import org.springframework.web.bind.annotation.DeleteMapping;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.PutMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+@RequestMapping({"/itens"})
+@CrossOrigin(
+   origins = {"*"}
+)
+public class ItemController {
+   @Autowired
+   private ItemService service;
+
+   public ItemController() {
+      throw new Error("Unresolved compilation problems: \n\tSyntax error on token(s), misplaced construct(s)\n\tSyntax error on token(s), misplaced construct(s)\n\tSyntax error on token \"/\", || expected\n\tSyntax error on token(s), misplaced construct(s)\n\tSyntax error on tokens, delete these tokens\n\tThe declared package \"br.com.lista.demo.controller\" does not match the expected package \"br.comLista.controller\"\n\tSyntax error on tokens, delete these tokens\n\tThe import br.com cannot be resolved\n\tSyntax error on tokens, delete these tokens\n\tThe import br.com cannot be resolved\n\tSyntax error on tokens, delete these tokens\n\tSyntax error on tokens, delete these tokens\n\tSyntax error on tokens, delete these tokens\n\tSyntax error on tokens, delete these tokens\n\tSyntax error on token \";\", instanceof expected\n\tSyntax error on tokens, delete these tokens\n\tItemService cannot be resolved to a type\n\tSyntax error on token \";\", instanceof expected\n\tItem cannot be resolved to a type\n\tSyntax error on token \">\", ? expected after this token\n\tItemService cannot be resolved to a type\n\tSyntax error on token \"}\", delete this token\n\tSyntax error on token(s), misplaced construct(s)\n\tSyntax error on token \")\", instanceof expected\n\tItem cannot be resolved to a type\n\tSyntax error on token \"(\", instanceof expected\n\tSyntax error on token(s), misplaced construct(s)\n\tItemService cannot be resolved to a type\n\tSyntax error on token \"}\", , expected after this token\n\tSyntax error on tokens, delete these tokens\n\tItem cannot be resolved to a type\n\tSyntax error on token \"Item\", . expected\n\tItem cannot be resolved to a type\n\tSyntax error on token(s), misplaced construct(s)\n\tItemService cannot be resolved to a type\n\tSyntax error on token \"}\", , expected after this token\n\tSyntax error on token \")\", instanceof expected\n\tItem cannot be resolved to a type\n\tSyntax error on token \"(\", instanceof expected\n\tSyntax error on token \",\", instanceof expected\n\tItem cannot be resolved to a type\n\tItem cannot be resolved to a type\n\tItemService cannot be resolved to a type\n\tItemService cannot be resolved to a type\n\tSyntax error on token \"}\", , expected after this token\n\tSyntax error on token \")\", instanceof expected\n\tSyntax error on token \"(\", instanceof expected\n\tSyntax error on token \")\", , expected after this token\n\tItemService cannot be resolved to a type\n");
+   }
+
+   @GetMapping
+   public List<Item> listar() {
+      throw new Error("Unresolved compilation problems: \n\tItem cannot be resolved to a type\n\tSyntax error on token \">\", ? expected after this token\n\tItemService cannot be resolved to a type\n\tSyntax error on token \"}\", delete this token\n");
+   }
+
+   @GetMapping({"/{id}"})
+   public Item buscar(@PathVariable Long id) {
+      throw new Error("Unresolved compilation problems: \n\tSyntax error on token(s), misplaced construct(s)\n\tSyntax error on token \")\", instanceof expected\n\tItem cannot be resolved to a type\n\tSyntax error on token \"(\", instanceof expected\n\tItemService cannot be resolved to a type\n\tSyntax error on token \"}\", , expected after this token\n");
+   }
+
+   @PostMapping
+   public Item adicionar(@RequestBody Item item) {
+      throw new Error("Unresolved compilation problems: \n\tSyntax error on tokens, delete these tokens\n\tItem cannot be resolved to a type\n\tSyntax error on token \"Item\", . expected\n\tItem cannot be resolved to a type\n\tItemService cannot be resolved to a type\n\tSyntax error on token \"}\", , expected after this token\n");
+   }
+
+   @PutMapping({"/{id}"})
+   public Item atualizar(@PathVariable Long id, @RequestBody Item item) {
+      throw new Error("Unresolved compilation problems: \n\tSyntax error on token \")\", instanceof expected\n\tItem cannot be resolved to a type\n\tSyntax error on token \"(\", instanceof expected\n\tSyntax error on token \",\", instanceof expected\n\tItem cannot be resolved to a type\n\tItem cannot be resolved to a type\n\tItemService cannot be resolved to a type\n\tItemService cannot be resolved to a type\n\tSyntax error on token \"}\", , expected after this token\n");
+   }
+
+   @DeleteMapping({"/{id}"})
+   public void deletar(@PathVariable Long id) {
+      throw new Error("Unresolved compilation problems: \n\tSyntax error on token \")\", instanceof expected\n\tSyntax error on token \"(\", instanceof expected\n\tSyntax error on token \")\", , expected after this token\n\tItemService cannot be resolved to a type\n");
+   }
+}
